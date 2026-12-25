@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>ODDBITS GAMES | استودیوی مستقل بازی‌سازی</title>
+  <meta name="description" content="دنیای پیکسلی استودیوی مستقل ODDBITS GAMES، بازی‌ها، اعضای تیم و راه‌های ارتباط با ما.">
+  <meta name="theme-color" content="#0b061e">
+  <link rel="icon" href="assets/bit.png">
+  <link rel="preload" href="assets/fonts/vazirmatn.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles/site.css">
+  <script defer src="content.js"></script>
+  <script defer src="scripts/brand.js"></script>
+  <script defer src="scripts/site.js"></script>
+  <script defer src="scripts/sky.js"></script>
+</head>
+<body>
+  <div id="loader" aria-hidden="true"><img src="assets/bit.png" alt=""><b>ODDBITS</b><i></i></div>
+  <a class="skip" href="#games">رفتن به بازی‌ها</a>
+  <header id="header">
+    <div class="topbar wrap">
+      <a href="#home" class="brand" aria-label="Oddbits Games"><img src="assets/bit.png" alt=""><canvas class="word" aria-hidden="true"></canvas></a>
+      <button id="menu" class="icon" aria-expanded="false" aria-controls="nav" aria-label="منوی سایت"><i></i></button>
+      <nav id="nav" aria-label="منوی اصلی">
+        <a href="#home" aria-current="location">خانه</a>
+        <a href="#games">بازی‌ها</a>
+        <a href="#studio">درباره ما</a>
+        <a href="#team">تیم</a>
+        <a href="#values">ارزش‌ها</a>
+      </nav>
+      <a class="connect" href="#contact">ارتباط با ما<span class="glyph" data-icon="mail"></span></a>
+    </div>
+    <div class="progress"></div>
+  </header>
+  <main>
+    <section id="home" aria-label="خانه">
+      <picture id="land">
+        <source media="(max-aspect-ratio: 4/5)" srcset="assets/art/portrait.webp">
+        <img fetchpriority="high" src="assets/art/world.webp" alt="">
+      </picture>
+      <canvas id="sky" aria-hidden="true"></canvas>
+      <div class="lockup">
+        <h1><span class="sr">ODDBITS GAMES</span><canvas id="title" aria-hidden="true"></canvas></h1>
+        <p>استودیوی مستقل بازی‌سازی</p>
+      </div>
+      <a class="scroll" href="#games" aria-label="رفتن به بازی‌ها"><span class="glyph" data-icon="down"></span></a>
+      <button id="sound" class="icon" aria-label="صدای دکمه‌ها" aria-pressed="false"><span class="glyph" data-icon="mute"></span></button>
+    </section>
+    <section id="games" class="band">
+      <div class="wrap reveal">
+        <div class="section-title"><h2>بازی‌های ما</h2><div class="arrows" id="gameControls" hidden>
+          <button class="icon" data-game-step="-1" aria-label="بازی قبلی">→</button>
+          <button class="icon" data-game-step="1" aria-label="بازی بعدی">←</button>
+        </div></div>
+        <article class="feature">
+          <img id="cover" alt="">
+          <div class="details">
+            <span class="status" id="status"></span>
+            <h3 id="gameName" dir="auto"></h3>
+            <p id="description"></p>
+            <div class="actions">
+              <a class="btn" href="#gallery" id="watch"><span class="glyph" data-icon="play"></span>پیش‌نمایش</a>
+              <a class="btn secondary" href="#download" id="more">جزئیات بازی</a>
+            </div>
+          </div>
+        </article>
+        <div id="download"><dl id="specs"></dl><a id="buy" class="btn" hidden></a></div>
+        <div id="gallery" tabindex="0" role="region" aria-label="تریلر و تصاویر بازی">
+          <div id="track"></div>
+          <button class="icon prev" data-step="-1" aria-label="تصویر قبلی">‹</button>
+          <button class="icon next" data-step="1" aria-label="تصویر بعدی">›</button>
+        </div>
+        <div id="dots" aria-label="انتخاب تصویر"></div>
+      </div>
+    </section>
+    <section id="studio" class="band">
+      <div class="wrap split reveal">
+        <div><h2>درباره استودیو</h2><p id="about"></p><a class="textlink" href="#team">آشنایی با تیم <span>↙</span></a></div>
+        <img loading="lazy" src="assets/art/studio.webp" alt="میز کار پیکسلی استودیو">
+      </div>
+    </section>
+    <section id="team" class="band wrap reveal"><h2>تیم ما</h2><div class="grid" id="members"></div></section>
+    <section id="values" class="band wrap reveal"><h2>ارزش‌های ما</h2><div class="grid" id="principles"></div></section>
+    <section id="contact" class="band">
+      <canvas id="tide" aria-hidden="true"></canvas>
+      <div class="wrap reveal">
+        <img class="bot" src="assets/bit.png" alt="">
+        <h2>ارتباط با ما</h2>
+        <p id="contactText"></p>
+        <div class="actions" id="contacts"><button class="btn" id="ask">گفت‌وگو با بیت <span class="glyph" data-icon="chat"></span></button></div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><a href="#home" class="brand" aria-label="Oddbits Games"><img src="assets/bit.png" alt=""><canvas class="word" aria-hidden="true"></canvas></a><span dir="ltr">© <time></time> ODDBITS GAMES</span><a href="#home">بازگشت به بالا ↑</a></footer>
+  <button id="bubble" aria-label="گفت‌وگو با بیت" aria-expanded="false" aria-controls="chat"><span class="glyph" data-icon="chat"></span></button>
+  <aside id="chat" aria-label="راهنمای استودیو" hidden>
+    <div class="chat-head"><img src="assets/bit.png" alt=""><strong>بیت | راهنمای استودیو</strong><button class="icon" id="close" aria-label="بستن گفتگو">×</button></div>
+    <div id="messages" role="log" aria-live="polite"></div>
+    <div id="chips"></div>
+    <form id="form"><input id="question" aria-label="سؤال شما" placeholder="سؤالت رو بنویس…" maxlength="300" autocomplete="off" required><button aria-label="ارسال">←</button></form>
+  </aside>
+  <noscript>برای دیدن بازی‌ها و انیمیشن‌ها جاوااسکریپت مرورگرت را فعال کن.</noscript>
+</body>
+</html>
