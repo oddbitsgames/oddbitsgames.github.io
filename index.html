@@ -4,9 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <title>ODDBITS GAMES | استودیوی مستقل بازی‌سازی</title>
-  <meta name="description" content="دنیای پیکسلی استودیوی مستقل ODDBITS GAMES، بازی‌ها، اعضای تیم و راه‌های ارتباط با ما.">
-  <meta name="theme-color" content="#0b061e">
-  <link rel="icon" href="assets/bit.png">
+  <meta name="description" content="استودیوی مستقل ODDBITS GAMES، بازی‌ها، اعضای تیم و راه‌های ارتباط با ما.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/wordmark.svg" as="image">
   <link rel="preload" href="assets/fonts/vazirmatn.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles/site.css">
   <script defer src="content.js"></script>
@@ -15,11 +16,11 @@
   <script defer src="scripts/sky.js"></script>
 </head>
 <body>
-  <div id="loader" aria-hidden="true"><img src="assets/bit.png" alt=""><b>ODDBITS</b><i></i></div>
+  <div id="loader" aria-hidden="true"><img src="assets/mark.svg" alt=""><i></i></div>
   <a class="skip" href="#games">رفتن به بازی‌ها</a>
   <header id="header">
     <div class="topbar wrap">
-      <a href="#home" class="brand" aria-label="Oddbits Games"><img src="assets/bit.png" alt=""><canvas class="word" aria-hidden="true"></canvas></a>
+      <a href="#home" class="brand" aria-label="Oddbits Games"><img src="assets/mark.svg" alt=""></a>
       <button id="menu" class="icon" aria-expanded="false" aria-controls="nav" aria-label="منوی سایت"><i></i></button>
       <nav id="nav" aria-label="منوی اصلی">
         <a href="#home" aria-current="location">خانه</a>
@@ -28,19 +29,15 @@
         <a href="#team">تیم</a>
         <a href="#values">ارزش‌ها</a>
       </nav>
-      <a class="connect" href="#contact">ارتباط با ما<span class="glyph" data-icon="mail"></span></a>
+      <a class="connect" href="#contact">ارتباط با ما<span class="glyph" data-icon="arrow"></span></a>
     </div>
     <div class="progress"></div>
   </header>
   <main>
     <section id="home" aria-label="خانه">
-      <picture id="land">
-        <source media="(max-aspect-ratio: 4/5)" srcset="assets/art/portrait.webp">
-        <img fetchpriority="high" src="assets/art/world.webp" alt="">
-      </picture>
       <canvas id="sky" aria-hidden="true"></canvas>
       <div class="lockup">
-        <h1><span class="sr">ODDBITS GAMES</span><canvas id="title" aria-hidden="true"></canvas></h1>
+        <h1><img id="title" src="assets/wordmark.svg" width="1572" height="462" alt="ODDBITS GAMES"></h1>
         <p>استودیوی مستقل بازی‌سازی</p>
       </div>
       <a class="scroll" href="#games" aria-label="رفتن به بازی‌ها"><span class="glyph" data-icon="down"></span></a>
@@ -84,17 +81,17 @@
     <section id="contact" class="band">
       <canvas id="tide" aria-hidden="true"></canvas>
       <div class="wrap reveal">
-        <img class="bot" src="assets/bit.png" alt="">
+        <img class="bot" src="assets/mark.svg" alt="">
         <h2>ارتباط با ما</h2>
         <p id="contactText"></p>
         <div class="actions" id="contacts"><button class="btn" id="ask">گفت‌وگو با بیت <span class="glyph" data-icon="chat"></span></button></div>
       </div>
     </section>
   </main>
-  <footer class="wrap"><a href="#home" class="brand" aria-label="Oddbits Games"><img src="assets/bit.png" alt=""><canvas class="word" aria-hidden="true"></canvas></a><span dir="ltr">© <time></time> ODDBITS GAMES</span><a href="#home">بازگشت به بالا ↑</a></footer>
+  <footer class="wrap"><a href="#home" class="brand" aria-label="Oddbits Games"><img src="assets/mark.svg" alt=""></a><span dir="ltr">© <time></time> ODDBITS GAMES</span><a href="#home">بازگشت به بالا ↑</a></footer>
   <button id="bubble" aria-label="گفت‌وگو با بیت" aria-expanded="false" aria-controls="chat"><span class="glyph" data-icon="chat"></span></button>
   <aside id="chat" aria-label="راهنمای استودیو" hidden>
-    <div class="chat-head"><img src="assets/bit.png" alt=""><strong>بیت | راهنمای استودیو</strong><button class="icon" id="close" aria-label="بستن گفتگو">×</button></div>
+    <div class="chat-head"><img src="assets/mark.svg" alt=""><strong>بیت | راهنمای استودیو</strong><button class="icon" id="close" aria-label="بستن گفتگو">×</button></div>
     <div id="messages" role="log" aria-live="polite"></div>
     <div id="chips"></div>
     <form id="form"><input id="question" aria-label="سؤال شما" placeholder="سؤالت رو بنویس…" maxlength="300" autocomplete="off" required><button aria-label="ارسال">←</button></form>

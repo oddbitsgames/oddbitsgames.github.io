@@ -6,7 +6,7 @@ const studio = {
     {
       name: 'EMBER TRAIL',
       status: 'پروژهٔ نمونه',
-      description: 'با شنل نارنجی‌ات از میان ویرانه‌های معلق عبور کن. آن‌سوی هر دروازه، تکه‌ای از مسیر فراموش‌شدهٔ خانه پنهان است.',
+      description: 'از میان ویرانه‌های معلق عبور کن. آن‌سوی هر دروازه، تکه‌ای از مسیر فراموش‌شدهٔ خانه پنهان است.',
       genre: 'ماجراجویی و پلتفرمر',
       platform: 'رایانهٔ شخصی',
       cover: 'assets/art/ruins.webp',
@@ -18,9 +18,8 @@ const studio = {
     }
   ],
   team: [
-    { name: '', role: 'طراحی و توسعهٔ بازی', icon: 'pad', photo: '', link: '' },
-    { name: '', role: 'هنر و انیمیشن', icon: 'brush', photo: '', link: '' },
-    { name: '', role: 'موسیقی و صدا', icon: 'music', photo: '', link: '' }
+    { name: 'احمد میرزائی', role: 'طراح و برنامه‌نویس بازی‌ها', icon: 'code', photo: '', link: '' },
+    { name: 'عارف موذن', role: 'طراح گرافیک بازی‌ها', icon: 'brush', photo: '', link: '' }
   ],
   values: [
     { title: 'کنجکاوی', icon: 'star', text: 'برای بازیکنی که از مسیر اصلی دور می‌شود، چیزی برای کشف کردن می‌گذاریم.' },

@@ -8,9 +8,9 @@ const create = (tag, text) => {
 };
 
 const loadScreen = $('#loader');
-const firstFrame = $('#land img').decode().catch(() => {});
+const firstFrame = $('#title').decode().catch(() => {});
 const delay = ms => new Promise(resolve => setTimeout(resolve,ms));
-Promise.race([Promise.all([firstFrame,delay(1050)]),delay(2300)]).then(() => {
+Promise.race([Promise.all([firstFrame,delay(680)]),delay(1600)]).then(() => {
   loadScreen.classList.add('done');
   setTimeout(() => loadScreen.remove(),500);
 });
@@ -227,7 +227,7 @@ for (const card of all('.card')) {
     const y = event.clientY - box.top;
     card.style.setProperty('--x',x+'px');
     card.style.setProperty('--y',y+'px');
-    card.style.transform = 'perspective(900px) rotateY(' + (x/box.width-.5)*8 + 'deg) rotateX(' + (.5-y/box.height)*8 + 'deg)';
+    card.style.transform = 'perspective(900px) rotateY(' + (x/box.width-.5)*4 + 'deg) rotateX(' + (.5-y/box.height)*4 + 'deg)';
   };
   card.onpointerleave = () => card.removeAttribute('style');
 }
@@ -262,7 +262,7 @@ function reply(text) {
   if (/دانلود|خرید|قیمت|نصب/.test(q)) return game.store ?
     [game.name,game.price,'در بخش جزئیات بازی روی «'+game.button+'» بزن.'].filter(Boolean).join('\n') :
     'برای '+game.name+' هنوز لینک دریافت ثبت نشده. پیش‌نمایش رو در بخش بازی‌ها ببین.';
-  if (/اعضا|تیم|سازنده/.test(q)) return studio.team.map(member => [member.name,member.role].filter(Boolean).join(' — ')).join('\n');
+  if (/اعضا|تیم|سازنده|احمد|عارف|گرافیک|برنامه.?نویس|طراح/.test(q)) return studio.team.map(member => [member.name,member.role].filter(Boolean).join(' — ')).join('\n');
   if (/استودیو|درباره|oddbits/.test(q)) return studio.about;
   if (/بازی|تریلر|پروژه|game/.test(q) || q.includes(game.name.toLowerCase())) return [game.name+' · '+game.status,game.description,game.platform].join('\n');
   if (/سلام|درود|hello/.test(q)) return 'سلام! دوست داری از بازی‌ها بگم یا تیم؟';
